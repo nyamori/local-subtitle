@@ -4,7 +4,7 @@
 
 A small Windows x64 desktop application for generating SRT subtitles from local audio and video files. Drop media into the window, choose the language and output location, then start transcription on your own computer.
 
-> **Personal AI slop project.** AI-assisted code built to meet the author's own needs. No promise of general compatibility, professional subtitle accuracy, or ongoing maintenance. Source code is shared for reference, forks and personal modifications. **Pull requests are not accepted.**
+> **Personal AI slop project.** AI-assisted code built to meet the author's own needs. No promise of general compatibility, professional subtitle accuracy, or ongoing maintenance. Source code is shared for reference, forks and personal modifications.
 
 ## Quick start
 
